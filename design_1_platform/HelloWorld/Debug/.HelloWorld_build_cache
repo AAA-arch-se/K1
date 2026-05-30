@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildDb>
+    <Tool>
+        <Name>linker</Name>
+        <Parent>
+            <Path>C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\Debug\Exe\HelloWorld.out</Path>
+            <Output>
+                <Path>C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\Debug\List\HelloWorld.map</Path>
+            </Output>
+        </Parent>
+        <Parent>
+            <Path>E:\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\HelloWorld\Debug\Exe\HelloWorld.out</Path>
+            <Output>
+                <Path>E:\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\HelloWorld\Debug\List\HelloWorld.map</Path>
+            </Output>
+        </Parent>
+    </Tool>
+</BuildDb>

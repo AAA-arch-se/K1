@@ -1,0 +1,36 @@
+C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\Debug\BrowseInfo\FM_QL_bsp\ps_a7\libsrc\sdmmcps_v1_0\fmsh_sdmmc.pbi: \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\sdmmcps_v1_0\fmsh_sdmmc.c \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdio.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ycheck.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\yvals.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Defaults.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Config_Full.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Product.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ysizet.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\string.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Product_string.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdarg.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stddef.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\inttypes.h \
+  D:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdint.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_list.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_types.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_io.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_bitops.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_status.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_dbc.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_dev.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_delay.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\sdmmcps_v1_0\fmsh_sdmmc_lib.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\sdmmcps_v1_0\fmsh_sdmmc_private.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\sdmmcps_v1_0\fmsh_sdmmc.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\include\fmsh_ps_parameters.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_hw_platform\ps_init.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\sdmmcps_v1_0\fmsh_sdmmc_protocol.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\sdmmcps_v1_0\fmsh_sdmmc_hw.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac_lib.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac_hw.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac.h \
+  C:\work\project\customer_modify\wp_gc_ctr_box_20250710_eth_up_ver\wp_gc_ctr_box\procise\gc_box\SDK\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac_private.h

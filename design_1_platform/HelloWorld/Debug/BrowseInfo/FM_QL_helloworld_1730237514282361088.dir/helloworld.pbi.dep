@@ -1,0 +1,58 @@
+C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\Debug\BrowseInfo\FM_QL_helloworld_1730237514282361088.dir\helloworld.pbi: \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\FM_QL_helloworld\helloworld.c \
+  C:\IAR\arm\inc\c\stdio.h C:\IAR\arm\inc\c\ycheck.h \
+  C:\IAR\arm\inc\c\yvals.h C:\IAR\arm\inc\c\DLib_Defaults.h \
+  C:\IAR\arm\inc\c\DLib_Config_Normal.h C:\IAR\arm\inc\c\DLib_Product.h \
+  C:\IAR\arm\inc\c\ysizet.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\FM_QL_helloworld\platform.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\FM_QL_helloworld\fmsh_print.h \
+  C:\IAR\arm\inc\c\string.h C:\IAR\arm\inc\c\DLib_Product_string.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\uartps_v1_0\fmsh_uart_lib.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\uartps_v1_0\fmsh_uart_private.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\uartps_v1_0\fmsh_uart_common.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common.h \
+  C:\IAR\arm\inc\c\stdarg.h C:\IAR\arm\inc\c\stddef.h \
+  C:\IAR\arm\inc\c\inttypes.h C:\IAR\arm\inc\c\stdint.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_list.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_types.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_io.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_bitops.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_status.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_dbc.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_dev.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_delay.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\uartps_v1_0\fmsh_uart_public.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\include\fmsh_parameters.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\include\fmsh_ps_parameters.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\FM_QL_hw_platform\ps_init.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\fatfs_v1_0\ff.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\fatfs_v1_0\ffconf.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\fatfs_v1_0\integer.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xdevcfg.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xdevcfg_hw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xil_types.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xil_io.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xil_printf.h \
+  C:\IAR\arm\inc\c\ctype.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xparameters.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xparameters_ps.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\bspconfig.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xpseudo_asm.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xreg_cortexa9.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xpseudo_asm_iccarm.h \
+  C:\IAR\arm\inc\c\aarch32\intrinsics.h \
+  C:\IAR\arm\inc\c\aarch32\iccarm_builtin.h \
+  C:\IAR\arm\inc\c\aarch32\iar_intrinsics_common.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xstatus.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\pl\include\xil_assert.h \
+  C:\IAR\arm\inc\c\math.h C:\IAR\arm\inc\c\DLib_float_setup.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\gicps_v1_0\fmsh_gic.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\gicps_v1_0\fmsh_gic_hw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\bootloader\exception_handler.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\include\fmsh_ps_parameters.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\qspips_v1_1\fmsh_qspips_lib.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\qspips_v1_1\fmsh_qspips.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\qspips_v1_1\fmsh_qspips_hw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\qspips_v1_1\fmsh_qspips_nor.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\qspips_v1_1\fmsh_qspips_nand.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\HelloWorld\..\FM_QL_bsp\libsrc\qspips_v1_1\fmsh_qspips_sw.h

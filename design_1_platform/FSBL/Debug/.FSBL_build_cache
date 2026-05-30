@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildDb>
+    <Tool>
+        <Name>linker</Name>
+        <Parent>
+            <Path>C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\Debug\Exe\FSBL.out</Path>
+            <Output>
+                <Path>C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\Debug\List\FSBL.map</Path>
+            </Output>
+        </Parent>
+    </Tool>
+</BuildDb>

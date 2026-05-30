@@ -1,0 +1,12 @@
+“design_1_platform”
+进入文件夹，双击打开design_1_platform.eww就进入IAR软件，在软件里进行代码的一些操作。
+代码有两个重要的文件，“design_1_platform\FSBL\FM_QL_fsbl”下的main.c文件，“design_1_platform\HelloWorld\FM_QL_helloworld”下的helloworld.c文件，main.c文件是与防拆卸启动相关，helloworld.c与逻辑加密有关。代码中有加相关注释。
+
+在IAR软件里面编译过后，会生成两个.out文件，分别是“design_1_platform\FSBL\Debug\Exe”路径下的FSBL.out，“design_1_platform\HelloWorld\Debug\Exe”下的HelloWorld.out。两个.out文件用于烧写sd卡并启动板卡。
+
+
+“GD32L235CBT6”
+防拆卸需要的外置单片机代码，双击打开"GD32L235CBT6\Project\"下的FCX.uvprojx，进入工程可增删修改代码。
+
+“文档”
+为此项目防拆卸功能需要参考的文档。

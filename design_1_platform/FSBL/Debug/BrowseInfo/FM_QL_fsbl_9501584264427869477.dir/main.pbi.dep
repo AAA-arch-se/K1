@@ -1,0 +1,72 @@
+C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\Debug\BrowseInfo\FM_QL_fsbl_9501584264427869477.dir\main.pbi: \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\bootloader\exception_handler.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\gicps_v1_0\fmsh_gic_hw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\gicps_v1_0\fmsh_gic.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\wdtps_v1_0\fmsh_wdt_public.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\wdtps_v1_0\fmsh_wdt_common.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\wdtps_v1_0\fmsh_wdt_private.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\wdtps_v1_0\fmsh_wdt_lib.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_watchdog.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\uartps_v1_0\fmsh_uart_public.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\uartps_v1_0\fmsh_uart_private.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\uartps_v1_0\fmsh_uart_lib.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\uartps_v1_0\fmsh_uart_common.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_uart_logout.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac_private.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac_hw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\dmaps_v1_0\fmsh_dmac_lib.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_dmac_config.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_dma.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\FatFs\integer.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\FatFs\ffconf.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\FatFs\ff.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_sd.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\qspips_v1_0\fmsh_qspips_flash.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\qspips_v1_0\fmsh_qspips_sw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\qspips_v1_0\fmsh_qspips_hw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\qspips_v1_0\fmsh_qspips.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\qspips_v1_0\fmsh_qspips_lib.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_qspi.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_nor.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\nfcps_v1_0\fmsh_nfcps_skipblock.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\nfcps_v1_0\fmsh_nfcps_bbm.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\nfcps_v1_0\fmsh_nfcps_flash.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\nfcps_v1_0\fmsh_nfcps_sw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\nfcps_v1_0\fmsh_nfcps_hw.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\nfcps_v1_0\fmsh_nfcps.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\nfcps_v1_0\fmsh_nfcps_model.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\nfcps_v1_0\fmsh_nfcps_lib.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_fnand.h \
+  C:\IAR\arm\inc\c\DLib_Product_string.h C:\IAR\arm\inc\c\ycheck.h \
+  C:\IAR\arm\inc\c\string.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\secure_v1_0\fmsh_sha.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\secure_v1_0\fmsh_efuse.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\boot_main.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_error.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\secure_v1_0\fmsh_authentication.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_header.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\secure_v1_0\fmsh_csudma.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\fmsh_sac.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\secure_v1_0\fmsh_aes_sm4.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\devcps_v1_0\fdevcps_common.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\devcps_v1_0\fdevcps_public.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\bootloader\cache.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_delay.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_dev.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_dbc.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_status.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_bitops.h \
+  C:\IAR\arm\inc\c\stdio.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_io.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_types.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common_list.h \
+  C:\IAR\arm\inc\c\stdint.h C:\IAR\arm\inc\c\inttypes.h \
+  C:\IAR\arm\inc\c\ysizet.h C:\IAR\arm\inc\c\DLib_Product.h \
+  C:\IAR\arm\inc\c\DLib_Config_Full.h C:\IAR\arm\inc\c\DLib_Defaults.h \
+  C:\IAR\arm\inc\c\yvals.h C:\IAR\arm\inc\c\stddef.h \
+  C:\IAR\arm\inc\c\stdarg.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\libsrc\common_v1_0\fmsh_common.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_bsp\include\fmsh_ps_parameters.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_hw_platform\ps_init.h \
+  C:\Users\hcz03\Desktop\K1\design_1_platform\FSBL\FM_QL_fsbl\main.c
